@@ -72,6 +72,12 @@ export default function RootLayout({ children }) {
             </a>
           </p>
           <p>
+            <strong style={{ color: "#111" }}>Free tools:</strong>{" "}
+            <a href="https://toolshub-five-sigma.vercel.app/">
+              ToolsHub — free PDF, image &amp; calculator tools
+            </a>
+          </p>
+          <p>
             <a href="/about">About</a> &middot;{" "}
             <a href="/contact">Contact</a> &middot;{" "}
             <a href="/privacy">Privacy Policy</a> &middot;{" "}

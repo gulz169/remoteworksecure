@@ -43,7 +43,7 @@ Long-term plans are cheaper per month than monthly plans, but you pay upfront fo
 
 ## NordVPN
 
-NordVPN is a good default choice for working from home in the UK. It has servers in multiple UK locations, supports WireGuard through its NordLynx protocol, and includes a kill switch. It also offers extra features such as a dedicated IP address and threat protection, which blocks some trackers and malicious websites. If you want a VPN that just works and has plenty of options, NordVPN is a safe pick.
+NordVPN is a good default choice for working from home in the UK. It has servers in multiple UK locations, supports WireGuard through its NordLynx protocol, and includes a kill switch. It also offers extra features such as a dedicated IP address and threat protection, which blocks some trackers and malicious websites. If you want a VPN that just works and has plenty of options, NordVPN is a safe pick. You can [try NordVPN here](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162202&url_id=902).
 
 Pros: large server network, UK servers in several cities, NordLynx protocol, kill switch.
 Cons: long-term plans require upfront payment, only 10 simultaneous devices.

@@ -27,7 +27,7 @@ Prices change often. Check the provider website before you buy.
 
 ## NordVPN
 
-NordVPN is one of the largest VPN providers. It offers servers in many countries, including the UK and the US, and supports WireGuard through its NordLynx protocol. A kill switch blocks your internet connection if the VPN drops, so your real IP address is not exposed by accident. NordVPN also offers extra features such as a dedicated IP address, double VPN servers and threat protection, which blocks some trackers and malicious websites.
+NordVPN is one of the largest VPN providers. It offers servers in many countries, including the UK and the US, and supports WireGuard through its NordLynx protocol. A kill switch blocks your internet connection if the VPN drops, so your real IP address is not exposed by accident. NordVPN also offers extra features such as a dedicated IP address, double VPN servers and threat protection, which blocks some trackers and malicious websites. You can [try NordVPN here](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162202&url_id=902).
 
 For remote work, the most useful part is reliability. If you work from cafes, co-working spaces or hotels, you need a VPN that connects quickly and stays connected. NordVPN has apps for Windows, Mac, iOS, Android and Linux, and browser extensions for Chrome, Firefox and Edge.
 

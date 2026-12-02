@@ -36,7 +36,7 @@ Cons: no free plan, costs more than NordPass, some features take time to learn.
 
 ## NordPass
 
-NordPass is made by the same company as NordVPN. If you already pay for NordVPN, NordPass is a natural addition, because you can use the same account and the two products share the same design. NordPass has shared folders for sharing logins with clients or a small team, secure password sharing, and an admin panel for managing users. It is simpler than 1Password, and that is both its strength and its weakness. It is easier to set up, but it has fewer controls for complex sharing.
+NordPass is made by the same company as NordVPN. If you already pay for NordVPN, NordPass is a natural addition, because you can use the same account and the two products share the same design. NordPass has shared folders for sharing logins with clients or a small team, secure password sharing, and an admin panel for managing users. It is simpler than 1Password, and that is both its strength and its weakness. It is easier to set up, but it has fewer controls for complex sharing. [Try NordPass here](https://go.nordpass.io/aff_c?offer_id=488&aff_id=162202&url_id=9356).
 
 NordPass has a free plan with limited features, which is useful if you want to try it before you pay. The paid plans are usually cheaper than 1Password on long-term plans, based on published prices. If your needs are simple, and you mainly need a safe place for your own logins plus occasional sharing, NordPass is enough.
 

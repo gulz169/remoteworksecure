@@ -31,7 +31,7 @@ Cons: no free plan, costs more than Bitwarden.
 
 ## NordPass
 
-NordPass is made by the same company as NordVPN. If your team already uses NordVPN, NordPass fits well. It has shared folders, secure password sharing and an admin panel for small teams.
+NordPass is made by the same company as NordVPN. If your team already uses NordVPN, NordPass fits well. It has shared folders, secure password sharing and an admin panel for small teams. [Try NordPass here](https://go.nordpass.io/aff_c?offer_id=488&aff_id=162202&url_id=9356).
 
 Pros: simple to use, works well with NordVPN, cheaper long-term plans.
 Cons: fewer advanced admin features than 1Password or Keeper.

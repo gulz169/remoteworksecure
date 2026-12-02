@@ -25,7 +25,7 @@ Prices change often. Check the provider website before you buy, and look for the
 
 ## NordVPN
 
-NordVPN is a good default choice for remote work. It supports WireGuard through NordLynx, has servers in the UK and US, and includes a kill switch. Its affiliate programme pays 40% on 1- and 2-year plans, plus 30% on renewals.
+NordVPN is a good default choice for remote work. It supports WireGuard through NordLynx, has servers in the UK and US, and includes a kill switch. You can [try NordVPN here](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162202&url_id=902).
 
 Pros: fast protocol, large server network, kill switch.
 Cons: long-term plans require upfront payment.
