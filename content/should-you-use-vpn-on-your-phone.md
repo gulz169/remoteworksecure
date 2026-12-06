@@ -56,7 +56,7 @@ Speed is similar. A VPN always adds some overhead, because your traffic is encry
 
 There are many free VPN apps in the app stores, and most of them are a bad idea for work. A free VPN has to pay for its servers somehow, and some free apps make money by showing ads, by limiting your data, or by collecting and selling information about what you do. That is the opposite of what a VPN is for.
 
-If you already pay for a VPN on your laptop, use the same provider's phone app — it is included in your subscription. If you do not pay for a VPN, a free tier from a trusted provider, such as Proton VPN, is a safer choice than a free app from a company you have never heard of. Check the privacy policy before you install anything.
+If you already pay for a VPN on your laptop, use the same provider's phone app — it is included in your subscription. If you do not have one yet, [try NordVPN here](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162202&url_id=902) — the same subscription covers your phone and your laptop, with a kill switch and a 30-day money-back guarantee. If you do not pay for a VPN, a free tier from a trusted provider, such as Proton VPN, is a safer choice than a free app from a company you have never heard of. Check the privacy policy before you install anything.
 
 ## A simple phone security checklist
 

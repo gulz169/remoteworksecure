@@ -31,7 +31,7 @@ Most modern websites use HTTPS, which encrypts the connection between your brows
 
 ### 1. Turn on your VPN first
 
-Connect to your VPN before you open email, Slack or any work tool. A VPN encrypts all of your traffic, not just your browser, so it protects apps as well as websites. If your VPN has a kill switch, turn it on. The kill switch blocks your internet if the VPN drops, so your traffic is never sent without protection.
+Connect to your VPN before you open email, Slack or any work tool. A VPN encrypts all of your traffic, not just your browser, so it protects apps as well as websites. If your VPN has a kill switch, turn it on. The kill switch blocks your internet if the VPN drops, so your traffic is never sent without protection. If you do not have a VPN yet, [try NordVPN here](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162202&url_id=902).
 
 ### 2. Check the network name
 

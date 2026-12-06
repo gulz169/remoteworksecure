@@ -17,7 +17,7 @@ Check two things before you install anything. First, check whether your employer
 
 ## Step 1: Choose a VPN
 
-Pick a VPN provider and create an account on its website. Look for a provider that offers apps for Windows and Mac, a kill switch, support for modern protocols such as WireGuard or OpenVPN, and a 30-day money-back guarantee. Most providers offer a discount on long-term plans, but check the renewal price before you buy, because it is often higher than the first-term price.
+Pick a VPN provider and create an account on its website. Look for a provider that offers apps for Windows and Mac, a kill switch, support for modern protocols such as WireGuard or OpenVPN, and a 30-day money-back guarantee. Most providers offer a discount on long-term plans, but check the renewal price before you buy, because it is often higher than the first-term price. If you do not have a VPN yet, [try NordVPN here](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162202&url_id=902) — it covers all of the above.
 
 Prices change often. Check the provider website before you buy.
 

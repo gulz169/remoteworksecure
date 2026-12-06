@@ -57,7 +57,7 @@ A free VPN is enough if you work remotely occasionally, you only need it for ema
 
 ## When you should pay for a VPN
 
-You should pay for a VPN if you work remotely every day, you make video calls, you upload large files, or you work from public Wi-Fi regularly. A paid plan gives you the full server network, faster speeds, no data limit, and a kill switch. Most paid VPNs offer a 30-day money-back guarantee, so you can try one and get a refund if it does not work for you. That is effectively a free trial, without the limits of a free tier.
+You should pay for a VPN if you work remotely every day, you make video calls, you upload large files, or you work from public Wi-Fi regularly. A paid plan gives you the full server network, faster speeds, no data limit, and a kill switch. Most paid VPNs offer a 30-day money-back guarantee, so you can try one and get a refund if it does not work for you. That is effectively a free trial, without the limits of a free tier. If you want to try one, [try NordVPN here](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162202&url_id=902).
 
 ## Frequently asked questions
 

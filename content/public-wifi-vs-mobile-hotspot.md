@@ -61,7 +61,7 @@ Check your data allowance before you rely on a hotspot for a full working day. I
 - You are doing low-risk work, such as reading articles or writing, and you have a VPN and two-factor authentication turned on.
 
 **Use both, with a VPN, when:**
-- You want the best of both. A VPN encrypts your traffic on public Wi-Fi, and it also protects you on a hotspot. If you already pay for a VPN, use it on both connections.
+- You want the best of both. A VPN encrypts your traffic on public Wi-Fi, and it also protects you on a hotspot. If you already pay for a VPN, use it on both connections. If you do not have one yet, [try NordVPN here](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162202&url_id=902).
 
 ## How to set up a hotspot safely
 
